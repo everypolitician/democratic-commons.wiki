@@ -15,6 +15,7 @@
     * **<some_admin_area>**
     * **<some_electoral districts>**
     * _index.json_
+      * JSON describing the contents of the subfolders in `boundaries/build/`
   * **scripts**
   * **source**
  
