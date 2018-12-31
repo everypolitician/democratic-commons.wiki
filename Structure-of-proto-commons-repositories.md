@@ -6,7 +6,7 @@
 
 ### Repository Structure Layout
 * **boundaries**
-  * **build **
+  * **build**
     * **country**
     * **<some_admin_area>**
     * **<some_electoral districts>**
