@@ -24,8 +24,13 @@
     * _index.json_
       * JSON describing the contents of the subfolders in `boundaries/build/`
   * **scripts**
+    * _some_script.py_
+      scripts to download or process source data.
   * **source**
- 
+    * _sources.shp_
+      Unmodified source files.
+    * _source.txt_
+      Information about where the source files come from
 * **legislative**
 * **executive**
 
