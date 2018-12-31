@@ -14,7 +14,13 @@
         * The attributes of the shapefile as a csv. Should be the same as `ogr2ogr -f csv  <admin_area>.csv <admin_area>.shp`
       * _<admin_area>-COPYRIGHT_
         * Licence and conditions of use.
-    * **<some_electoral districts>**
+    * **<electoral_district>** (electoral districts for the admin areas)
+      * _<electoral_district>.dbf, <electoral_district>.cpg, <electoral_district>.prj, <electoral_district>.shp, <electoral_district>.shx_
+        * The shapefile containing polygons of the type of electoral district listed. 
+      * _<electoral_district>.csv_
+        * The attributes of the shapefile as a csv. Should be the same as `ogr2ogr -f csv  <electoral_district>.csv <electoral_district>.shp`
+      * _<electoral_district>-COPYRIGHT_
+        * Licence and conditions of use.
     * _index.json_
       * JSON describing the contents of the subfolders in `boundaries/build/`
   * **scripts**
