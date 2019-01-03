@@ -55,4 +55,10 @@ Example:
 
 | Key | Value |
 |-----|-------|
-|directory| name of directory in `boundaries/build` 
+|directory| name of directory in `boundaries/build`|
+|area_type_wikidata_item_id||
+|associations||
+|comment||
+|position_item_id||
+|name_columns| map of `language:name of column` for each language which has a name provided|
+|filter| column and match to filter if there is more than one area type and/set of associations per directory|
