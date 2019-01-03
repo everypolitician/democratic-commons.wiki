@@ -56,9 +56,9 @@ Example:
 | Key | Value |
 |-----|-------|
 |directory| name of directory in `boundaries/build`|
-|area_type_wikidata_item_id||
-|associations||
-|comment||
-|position_item_id||
+|area_type_wikidata_item_id|P31 item in Wikidata which is shared by all boundaries covered by entry|
+|associations|P1313 position which has jurisdiction over the area and/or P527 of the legislative body of which boundaries are electoral districts.|
+|comment|Associated Position Wikidata entity English Label|
+|position_item_id|Associated Position Wikidata entity QID|
 |name_columns| map of `language:name of column` for each language which has a name provided|
 |filter| column and match to filter if there is more than one area type and/set of associations per directory|
