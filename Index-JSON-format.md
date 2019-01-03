@@ -52,3 +52,7 @@ Example:
   },
 
   ```
+
+| Key | Value |
+|-----|-------|
+|directory| name of directory in `boundaries/build` 
