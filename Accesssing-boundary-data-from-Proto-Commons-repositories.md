@@ -1,6 +1,6 @@
 # Getting Boundary Data
 ## If you have git installed:
-  * Run `git clone git@github.com:everypolitician/proto-commons-<country-name>.git` with the name of your country substituted for '<country-name>'
+  * Run `git clone git@github.com:everypolitician/proto-commons-<country-name>.git` with the name of your country substituted for `<country-name>`
 
 ## If you don't have git installed:
   * Click on 'Clone or Download' and select 'Download as zip'
